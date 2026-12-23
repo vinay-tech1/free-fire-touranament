@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Elite Fire Club | Free Fire Tournaments</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="fx"></canvas>
+    <nav><a class="logo" href="#home">🔥 ELITE <span>FIRE</span> CLUB</a>
+        <button id="burger" aria-label="Menu">☰</button>
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tournaments">Tournaments</a></li>
+            <li><a href="#prizes">Prize Pool</a></li>
+            <li><a href="#modes">Game Modes</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#rules">Rules</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a class="nb" href="login.html">Login</a></li>
+            <li><a class="nb" href="#register">Register</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>ELITE FIRE CLUB</h1>
+        <h3>ENTER THE BATTLE. DOMINATE THE LOBBY. BECOME THE ELITE.</h3>
+        <p>Join competitive Free Fire tournaments, build your squad, compete against skilled players and fight for
+            exciting rewards.</p>
+        <div><a class="btn" href="#tournaments">JOIN TOURNAMENT</a> <a class="btn ghost" href="#register">REGISTER
+                NOW</a></div>
+    </header>
+
+    <section class="sec">
+        <div class="grid g4">
+            <div class="card stat"><b data-n="500">0</b><span>Players</span></div>
+            <div class="card stat"><b data-n="100">0</b><span>Teams</span></div>
+            <div class="card stat"><b data-n="25">0</b><span>Tournaments</span></div>
+            <div class="card stat"><b data-n="100000" data-p="₹">0</b><span>Prize Pool</span></div>
+        </div>
+    </section>
+
+    <section class="sec" id="tournaments">
+        <h2>UPCOMING TOURNAMENT</h2>
+        <div class="card tour">
+            <div class="ban">ELITE CUP S1</div>
+            <div>
+                <h3>Elite Fire Cup – Season 1</h3><span class="badge">Registration Open</span>
+                <ul>
+                    <li>Mode: <b>Squad (4v4)</b></li>
+                    <li>Entry Fee: <b>₹50 / team</b></li>
+                    <li>Prize Pool: <b>₹1,00,000</b></li>
+                    <li>Teams: <b>64 / 100</b> registered</li>
+                    <li>Date: <b>15/11/2026</b> · Time: <b>06:00 PM</b></li>
+                </ul>
+                <div id="cd">
+                    <div><b>00</b><small>DAYS</small></div>
+                    <div><b>00</b><small>HRS</small></div>
+                    <div><b>00</b><small>MIN</small></div>
+                    <div><b>00</b><small>SEC</small></div>
+                </div>
+                <a class="btn" href="#register">JOIN NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec" id="modes">
+        <h2>GAME MODES</h2>
+        <div class="grid g4">
+            <div class="card mode"><i>🎯</i>
+                <h3>SOLO</h3>
+                <p>1 Player · Entry ₹20<br>Winner takes ₹10,000</p><a class="btn" href="#register">JOIN</a>
+            </div>
+            <div class="card mode"><i>🤝</i>
+                <h3>DUO</h3>
+                <p>2 Players · Entry ₹30<br>Prize ₹20,000</p><a class="btn" href="#register">JOIN</a>
+            </div>
+            <div class="card mode"><i>🔥</i>
+                <h3>SQUAD</h3>
+                <p>4 Players · Entry ₹50<br>Prize ₹50,000</p><a class="btn" href="#register">JOIN</a>
+            </div>
+            <div class="card mode"><i>⚔️</i>
+                <h3>CLASH SQUAD</h3>
+                <p>Team based · Entry ₹40<br>Prize ₹20,000</p><a class="btn" href="#register">JOIN</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec" id="prizes">
+        <h2>PRIZE POOL</h2>
+        <div class="grid g4">
+            <div class="card prize first">🥇 1st Place<b>₹50,000</b></div>
+            <div class="card prize">🥈 2nd Place<b>₹25,000</b></div>
+            <div class="card prize">🥉 3rd Place<b>₹15,000</b></div>
+            <div class="card prize">⭐ MVP<b>₹10,000</b></div>
+        </div>
+    </section>
+
+    <section class="sec" id="teams">
+        <h2>TEAM SYSTEM</h2>
+        <div class="grid g3">
+            <div class="card">
+                <h3>Create Team</h3>
+                <p>Pick a name and become team leader. Squad teams hold 4 members.</p>
+            </div>
+            <div class="card">
+                <h3>Join & Invite</h3>
+                <p>Join with a team code or invite friends. Leaders can remove members.</p>
+            </div>
+            <div class="card">
+                <h3>Team Card</h3>
+                <p>👑 Leader · Member 1 · Member 2 · Member 3 · Member 4<br>Status: <span class="badge">Approved</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec rules" id="rules">
+        <h2>TOURNAMENT RULES</h2>
+        <ol>
+            <li>Use your registered Free Fire account.</li>
+            <li>Provide the correct Free Fire UID.</li>
+            <li>Hacking or cheating is strictly prohibited.</li>
+            <li>Follow the tournament schedule.</li>
+            <li>Join the match room on time.</li>
+            <li>Any rule violation may result in disqualification.</li>
+            <li>Decisions are handled by the tournament management team.</li>
+            <li>Follow instructions from the match organizer.</li>
+        </ol>
+    </section>
+
+    <section class="sec" id="register">
+        <h2>PLAYER REGISTRATION</h2>
+        <form id="reg"><input name="name" placeholder="Full Name" required><input name="uid" placeholder="Free Fire UID"
+                required inputmode="numeric">
+            <input name="ign" placeholder="In-Game Name" required><input name="mobile" placeholder="Mobile Number"
+                type="tel" pattern="[0-9]{10}" required>
+            <input name="email" type="email" placeholder="Email" required><input name="password" type="password"
+                placeholder="Password" minlength="6" required>
+            <input name="confirm" type="password" placeholder="Confirm Password" required><input name="team"
+                placeholder="Team Name">
+            <select name="mode">
+                <option>Solo</option>
+                <option>Duo</option>
+                <option selected>Squad</option>
+                <option>Clash Squad</option>
+            </select>
+            <label class="chk"><input type="checkbox" required> I ACCEPT THE RULES</label>
+            <button class="btn" type="submit">REGISTER NOW</button>
+            <p id="msg"></p>
+        </form>
+    </section>
+
+    <section class="sec" id="staff">
+        <h2>MEET THE TOURNAMENT TEAM</h2>
+        <div class="grid g4">
+            <div class="card staff">
+                <div class="av">VK</div>
+                <h3>Vinay Kumar</h3><em>👑 TOURNAMENT HOST</em>
+                <p>Responsible for overall tournament hosting and tournament coordination.</p>
+                <div class="soc"><span>IG</span><span>YT</span><span>DC</span></div>
+            </div>
+            <div class="card staff">
+                <div class="av">YZ</div>
+                <h3>Yashir Zahir</h3><em>🛡️ ADMIN</em>
+                <p>Responsible for player registration, team management and administrative operations.</p>
+                <div class="soc"><span>IG</span><span>YT</span><span>DC</span></div>
+            </div>
+            <div class="card staff">
+                <div class="av">AP</div>
+                <h3>Aryan Pandey</h3><em>🎮 MATCH ORGANIZER</em>
+                <p>Responsible for match scheduling, room management and match coordination.</p>
+                <div class="soc"><span>IG</span><span>YT</span><span>DC</span></div>
+            </div>
+            <div class="card staff">
+                <div class="av">KA</div>
+                <h3>Kafeel Ahmad</h3><em>⚙️ TECHNICAL MANAGER</em>
+                <p>Responsible for website operations, technical support and tournament technology.</p>
+                <div class="soc"><span>IG</span><span>YT</span><span>DC</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec about" id="about">
+        <h2>ABOUT ELITE FIRE CLUB</h2>
+        <p>Elite Fire Club is a competitive Free Fire tournament platform created for players who want to test their
+            skills, compete with other squads and experience organized esports tournaments.</p>
+        <h3>Play • Compete • Conquer</h3>
+    </section>
+
+    <section class="sec" id="contact">
+        <h2>CONTACT</h2>
+        <form id="con">
+            <p style="text-align:center;color:var(--y)">Elite Fire Club Tournament Support</p>
+            <input placeholder="Name" required><input type="email" placeholder="Email" required><input type="tel"
+                placeholder="Mobile" required><textarea rows="4" placeholder="Message" required></textarea>
+            <button class="btn">SEND MESSAGE</button>
+            <p id="cm" style="text-align:center;color:var(--y)"></p>
+        </form>
+    </section>
+
+    <footer><a class="logo" href="#home">🔥 ELITE <span>FIRE</span> CLUB</a>
+        <p>Enter the Battle. Become the Elite.</p>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tournaments">Tournaments</a></li>
+            <li><a href="#rules">Rules</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">Discord</a></li>
+            <li><a href="#">Facebook</a></li>
+        </ul>
+        <small>© 2026 Elite Fire Club. All Rights Reserved.</small>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
